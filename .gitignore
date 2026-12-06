@@ -1,5 +1,8 @@
 __pycache__/
-*.pyc
+*.py[cod]
 .DS_Store
+._*
 *.chk
 *.tmp
+*.new.tmp
+.mplconfig/

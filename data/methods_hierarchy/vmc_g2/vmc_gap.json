@@ -1,0 +1,6 @@
+{
+  "gap_mev": 96.93483084720957,
+  "stderr_mev": 31.96805794245555,
+  "common_jastrow_sha256": "89bed1e9e21314f54cf9117c877ac86adf1364dbfa101ec3499dcd3eb8179ed0",
+  "relative_sampling_budget_for_10mev_stderr": 10.219567286121954
+}

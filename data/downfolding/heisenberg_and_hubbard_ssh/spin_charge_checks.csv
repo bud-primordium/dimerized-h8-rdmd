@@ -1,0 +1,7 @@
+﻿geometry,ntrain,observable,CAS,DMD,RDMD
+G3,397,ST_meV,294.9,924.7,274.0
+G3,397,mz_MAE,0,0.0292,0.0043
+G3,397,end_spin,-0.3627,-0.1766,-0.3982
+G3,397,left_transition_strength,0.1377,0.0881,0.1462
+G3,397,end_charge_neg_cov,0.0046,0.0052,0.00327
+G3,397,next_gap_eV,2.591,2.448,3.169

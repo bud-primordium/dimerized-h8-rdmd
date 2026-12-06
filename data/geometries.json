@@ -1,0 +1,110 @@
+[
+  {
+    "id": "G1",
+    "rbar": 3.6,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/G1_descriptors_400.csv"
+  },
+  {
+    "id": "G2",
+    "rbar": 3.0,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/G2_descriptors_400.csv"
+  },
+  {
+    "id": "G3",
+    "rbar": 2.4,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/G3_descriptors_400.csv"
+  },
+  {
+    "id": "G4",
+    "rbar": 3.0,
+    "delta": -0.25,
+    "descriptors": "data/all_electron/descriptors_400/G4_descriptors_400.csv"
+  },
+  {
+    "id": "G5",
+    "rbar": 2.7,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/G5_descriptors_400.csv"
+  },
+  {
+    "id": "G6",
+    "rbar": 3.0,
+    "delta": 0.45,
+    "descriptors": "data/all_electron/descriptors_400/G6_descriptors_400.csv"
+  },
+  {
+    "id": "G7",
+    "rbar": 3.0,
+    "delta": 0.4,
+    "descriptors": "data/all_electron/descriptors_400/G7_descriptors_400.csv"
+  },
+  {
+    "id": "D00",
+    "rbar": 3.0,
+    "delta": 0.0,
+    "descriptors": "data/all_electron/descriptors_400/D00_descriptors_400.csv"
+  },
+  {
+    "id": "D01",
+    "rbar": 3.0,
+    "delta": 0.05,
+    "descriptors": "data/all_electron/descriptors_400/D01_descriptors_400.csv"
+  },
+  {
+    "id": "D02",
+    "rbar": 3.0,
+    "delta": 0.1,
+    "descriptors": "data/all_electron/descriptors_400/D02_descriptors_400.csv"
+  },
+  {
+    "id": "D03",
+    "rbar": 3.0,
+    "delta": 0.15,
+    "descriptors": "data/all_electron/descriptors_400/D03_descriptors_400.csv"
+  },
+  {
+    "id": "D04",
+    "rbar": 3.0,
+    "delta": 0.2,
+    "descriptors": "data/all_electron/descriptors_400/D04_descriptors_400.csv"
+  },
+  {
+    "id": "D06",
+    "rbar": 3.0,
+    "delta": 0.3,
+    "descriptors": "data/all_electron/descriptors_400/D06_descriptors_400.csv"
+  },
+  {
+    "id": "D07",
+    "rbar": 3.0,
+    "delta": 0.35,
+    "descriptors": "data/all_electron/descriptors_400/D07_descriptors_400.csv"
+  },
+  {
+    "id": "R2p6",
+    "rbar": 2.6,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/R2p6_descriptors_400.csv"
+  },
+  {
+    "id": "R2p8",
+    "rbar": 2.8,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/R2p8_descriptors_400.csv"
+  },
+  {
+    "id": "R3p2",
+    "rbar": 3.2,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/R3p2_descriptors_400.csv"
+  },
+  {
+    "id": "R3p4",
+    "rbar": 3.4,
+    "delta": 0.25,
+    "descriptors": "data/all_electron/descriptors_400/R3p4_descriptors_400.csv"
+  }
+]
